@@ -68,16 +68,16 @@
     "gbxml": {
       "nom": "Logiciel Export gbXML",
       "produit": "Logiciel Export gbXML",
-      "version": "1.1.0",
-      "date": "2026-11-10",
-      "titre": "Import de maquettes IFC (Revit, ArchiCAD)",
-      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/gbxml-v1.1.0",
+      "version": "1.1.1",
+      "date": "2026-11-17",
+      "titre": "Carte « Importer une maquette IFC » et barre de chargement",
+      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/gbxml-v1.1.1",
       "installeur": {
-        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/gbxml-v1.1.0/Installer-Logiciel-Export-gbXML-1.1.0.exe",
-        "sha256": "afefed8fdddff836e6d93f21d6917d664b4a93d352600daf6215906abb3da900",
-        "taille": 122808975
+        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/gbxml-v1.1.1/Installer-Logiciel-Export-gbXML-1.1.1.exe",
+        "sha256": "894991a266449ac575dbb189633f65f50c5abad6808dad806ec33c716e200f18",
+        "taille": 122812429
       }
     }
   },
-  "maj": "2026-11-10T17:22:34.051Z"
+  "maj": "2026-11-17T16:58:19.831Z"
 }
