@@ -3,81 +3,81 @@
     "cfd": {
       "nom": "Logiciel CFD INEX",
       "produit": "Logiciel CFD OpenFOAM",
-      "version": "1.29.0",
-      "date": "2026-11-10",
-      "titre": "Lignes de courant : style classique de la 1.27",
-      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/cfd-v1.29.0",
+      "version": "1.30.0",
+      "date": "2026-12-01",
+      "titre": "Dossier de travail Thermicien 3.0 (comme Pléiades)",
+      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/cfd-v1.30.0",
       "installeur": {
-        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/cfd-v1.29.0/Installer-Logiciel-CFD-OpenFOAM-1.29.0.exe",
-        "sha256": "1e4894b86131cedee2b2cd666755f86664b28455e10d0fedb662fbd61677a6b8",
-        "taille": 126332665
+        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/cfd-v1.30.0/Installer-Logiciel-CFD-OpenFOAM-1.30.0.exe",
+        "sha256": "d6ee3e3cad0377491e542d773d718776ba847670bae8ac2689dd0b237122daee",
+        "taille": 126338021
       }
     },
     "std": {
       "nom": "Logiciel STD INEX",
       "produit": "Logiciel STD EnergyPlus",
-      "version": "1.6.0",
-      "date": "2026-11-07",
-      "titre": "Bibliothèque façon Pléiades : scénarios, compositions, menuiseries, protections, ouvertures",
-      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/std-v1.6.0",
+      "version": "1.7.0",
+      "date": "2026-12-01",
+      "titre": "Dossier de travail Thermicien 3.0 (comme Pléiades)",
+      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/std-v1.7.0",
       "installeur": {
-        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/std-v1.6.0/Installer-Logiciel-STD-EnergyPlus-1.6.0.exe",
-        "sha256": "82cec381bccf2370c8b0b33cf4d20afcf297934752a196c7bd7cfbef2c457210",
-        "taille": 122739484
+        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/std-v1.7.0/Installer-Logiciel-STD-EnergyPlus-1.7.0.exe",
+        "sha256": "1eda1ddb153412b8817874f9d251f4a1f5c477aa3de9352fd7ce3f39de0ad43e",
+        "taille": 122744854
       }
     },
     "microclimat": {
       "nom": "Logiciel Microclimat",
       "produit": "Logiciel Microclimat Urbain",
-      "version": "1.2.2",
-      "date": "2026-11-05",
-      "titre": "Plus de raccourci sur le bureau",
-      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/microclimat-v1.2.2",
+      "version": "1.3.0",
+      "date": "2026-12-01",
+      "titre": "Dossier de travail Thermicien 3.0 (comme Pléiades)",
+      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/microclimat-v1.3.0",
       "installeur": {
-        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/microclimat-v1.2.2/Installer-Logiciel-Microclimat-Urbain-1.2.2.exe",
-        "sha256": "be883f62bfde234bb17102671b1a01cfd8cf51e3c21c6ec2157eaf8b426744f7",
-        "taille": 121891497
+        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/microclimat-v1.3.0/Installer-Logiciel-Microclimat-Urbain-1.3.0.exe",
+        "sha256": "63ab90ef1f18372cc95e086fcf3c4ecc081066519fed77a3335b89d50174f155",
+        "taille": 121896899
       }
     },
     "inex-soft": {
       "nom": "INEX SOFT",
       "produit": "INEX SOFT",
-      "version": "1.10.1",
-      "date": "2026-11-10",
-      "titre": "Mise à jour bloquée : le programme à fermer est nommé",
-      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/inex-soft-v1.10.1",
+      "version": "1.11.0",
+      "date": "2026-12-01",
+      "titre": "Dossier de travail Thermicien 3.0 (comme Pléiades)",
+      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/inex-soft-v1.11.0",
       "installeur": {
-        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/inex-soft-v1.10.1/Installer-INEX-SOFT-1.10.1.exe",
-        "sha256": "a772df5da457ad308468dfedab8c97044fef39f9abb2622e59ff1fb7b80f8c5a",
-        "taille": 121287374
+        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/inex-soft-v1.11.0/Installer-INEX-SOFT-1.11.0.exe",
+        "sha256": "b124c74c44b7703944189fca614814380ace4c03c03ff09868d8bb3219702c2d",
+        "taille": 121291535
       }
     },
     "ensoleillement": {
       "nom": "Logiciel Ensoleillement",
       "produit": "Logiciel Ensoleillement",
-      "version": "1.5.0",
-      "date": "2026-11-06",
-      "titre": "Bâtiments modifiables en 3D",
-      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/ensoleillement-v1.5.0",
+      "version": "1.6.0",
+      "date": "2026-12-01",
+      "titre": "Dossier de travail Thermicien 3.0 (comme Pléiades)",
+      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/ensoleillement-v1.6.0",
       "installeur": {
-        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/ensoleillement-v1.5.0/Installer-Logiciel-Ensoleillement-1.5.0.exe",
-        "sha256": "9580de8060dfc65d8f8d722f4ff6521d5d2499ec6906f55f675a390777badc50",
-        "taille": 121409687
+        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/ensoleillement-v1.6.0/Installer-Logiciel-Ensoleillement-1.6.0.exe",
+        "sha256": "07f728ba1129c918a133db7d63db3d13888e6a101792385401993010735022c3",
+        "taille": 121415151
       }
     },
     "gbxml": {
       "nom": "Logiciel Export gbXML",
       "produit": "Logiciel Export gbXML",
-      "version": "1.1.1",
-      "date": "2026-11-17",
-      "titre": "Carte « Importer une maquette IFC » et barre de chargement",
-      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/gbxml-v1.1.1",
+      "version": "1.2.0",
+      "date": "2026-12-01",
+      "titre": "Dossier de travail Thermicien 3.0 (comme Pléiades)",
+      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/gbxml-v1.2.0",
       "installeur": {
-        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/gbxml-v1.1.1/Installer-Logiciel-Export-gbXML-1.1.1.exe",
-        "sha256": "894991a266449ac575dbb189633f65f50c5abad6808dad806ec33c716e200f18",
-        "taille": 122812429
+        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/gbxml-v1.2.0/Installer-Logiciel-Export-gbXML-1.2.0.exe",
+        "sha256": "929b424059ee73b3698b53111b2421fe39e5d264aed826b48ff34fd01d0a5d3a",
+        "taille": 122821707
       }
     }
   },
-  "maj": "2026-11-17T16:58:19.831Z"
+  "maj": "2026-12-01T14:25:16.381Z"
 }
