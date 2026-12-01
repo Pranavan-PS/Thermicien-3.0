@@ -42,14 +42,14 @@
     "inex-soft": {
       "nom": "INEX SOFT",
       "produit": "INEX SOFT",
-      "version": "1.11.0",
+      "version": "1.11.1",
       "date": "2026-12-01",
-      "titre": "Dossier de travail Thermicien 3.0 (comme Pléiades)",
-      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/inex-soft-v1.11.0",
+      "titre": "Mise à jour d'INEX SOFT débloquée quand Claude est ouvert",
+      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/inex-soft-v1.11.1",
       "installeur": {
-        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/inex-soft-v1.11.0/Installer-INEX-SOFT-1.11.0.exe",
-        "sha256": "b124c74c44b7703944189fca614814380ace4c03c03ff09868d8bb3219702c2d",
-        "taille": 121291535
+        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/inex-soft-v1.11.1/Installer-INEX-SOFT-1.11.1.exe",
+        "sha256": "157bd29016c3e91e9eaa5a7d1c2f3a3147337eb134280f9793d5af1fe606c4cd",
+        "taille": 121291968
       }
     },
     "ensoleillement": {
@@ -79,5 +79,5 @@
       }
     }
   },
-  "maj": "2026-12-01T14:25:16.381Z"
+  "maj": "2026-12-01T14:43:39.729Z"
 }
