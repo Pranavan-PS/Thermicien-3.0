@@ -68,16 +68,16 @@
     "gbxml": {
       "nom": "Logiciel Export gbXML",
       "produit": "Logiciel Export gbXML",
-      "version": "1.2.0",
-      "date": "2026-12-01",
-      "titre": "Dossier de travail Thermicien 3.0 (comme Pléiades)",
-      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/gbxml-v1.2.0",
+      "version": "1.3.0",
+      "date": "2026-12-13",
+      "titre": "Export vers le Modeleur Pléiades (.plxm)",
+      "page": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/tag/gbxml-v1.3.0",
       "installeur": {
-        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/gbxml-v1.2.0/Installer-Logiciel-Export-gbXML-1.2.0.exe",
-        "sha256": "929b424059ee73b3698b53111b2421fe39e5d264aed826b48ff34fd01d0a5d3a",
-        "taille": 122821707
+        "url": "https://github.com/Pranavan-PS/Thermicien-3.0/releases/download/gbxml-v1.3.0/Installer-Logiciel-Export-gbXML-1.3.0.exe",
+        "sha256": "990f4d065d77c8645699b2ee21ab0ba01696c8307fd61285eafd44ce8fca2cf0",
+        "taille": 122856355
       }
     }
   },
-  "maj": "2026-12-01T14:43:39.729Z"
+  "maj": "2026-12-13T03:30:43.236Z"
 }
